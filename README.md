@@ -7,9 +7,10 @@ This data analysis project compares the cost of living, income, and affordabilit
 
 The purpose of this project is to explore how living expenses vary between Canadian cities and determine which cities may offer a better balance between income and basic living costs.
 
+
 ## Demo Link
 
-Demo: Coming soon
+[View the complete project on GitHub](https://github.com/itakasandy-wq/Cost-of-living-in-canada-Vs-Quality-of-life)
 
 ## Business Understanding
 
@@ -154,6 +155,6 @@ This project was created as part of my Data Analysis studies and portfolio devel
 
 ### Author
 
-**Sandy**
+**Sandy kayembe mbombo **
 
 Data Analysis Student
