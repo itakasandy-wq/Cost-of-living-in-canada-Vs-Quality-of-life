@@ -29,7 +29,7 @@ The main question for this project is:
 - Compare living expenses with income.
 - Identify which cities appear more affordable based on the available data.
 
--   ## Data Understanding
+  ## Data Understanding
 
 The dataset contains cost-of-living and income information for five major Canadian cities:
 
@@ -53,7 +53,9 @@ The dataset was reviewed for missing values, formatting problems, and data-entry
 
 One data-entry error was identified in the Montreal utilities value and corrected from "$450S" to "$450".
 
-The data was then organized and prepared in Microsoft Excel for further analysis and visualization. ## Data Preparation and Approach
+The data was then organized and prepared in Microsoft Excel for further analysis and visualization. 
+
+## Data Preparation and Approach
 
 The Data Analysis Lifecycle was used as the main methodology for this project.
 
@@ -93,7 +95,7 @@ The following dashboard was created in Microsoft Excel to compare the cost of li
 
 ![Cost of Living Canada Dashboard](cost%20of%20living%20dashboard.png)   
 
-The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities.
+The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities
 
                                                                                                                               
 
@@ -133,8 +135,20 @@ The following tools and technologies were used to complete this project:
 - Conditional formatting
 - Charts and data visualization
 - Dashboard creation
+
+- ## Setup
+
+To view and explore this project:
+
+1. Download the `Cost_of_Living_Canada_Portfolio_Analysis.xlsx` file from this GitHub repository.
+2. Open the file using Microsoft Excel.
+3. Select the **Clean Data** sheet to view the prepared dataset.
+4. Select the **Analysis** sheet to review the calculations and affordability analysis.
+5. Select the **Dashboard** sheet to view the charts and visualizations.
+
+No additional installation is required other than Microsoft Excel or compatible spreadsheet software.
  
-- ## Project Status
+ ## Project Status
 
 **Completed**
 
