@@ -89,7 +89,7 @@ These calculations helped compare each city's living expenses with its average a
 
 ## Data Visualization
 
-The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities.
+The following dashboard was created in Microsoft Excel to compare the cost of living and average 
 
 ![Cost of Living Canada Dashboard](cost%20of%20living%20dashboard.png)   
 
