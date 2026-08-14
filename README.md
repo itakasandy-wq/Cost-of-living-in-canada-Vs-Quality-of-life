@@ -80,6 +80,80 @@ The following measures were calculated:
 
 Total monthly basic costs were calculated using:
 
-**Monthly Rent + Food Costs + Transportation Costs + Utilities**
+*Monthly Rent + Food Costs + Transportation Costs + Utilities*
 
-These calculations helped compare each city's living expenses with its average annual income.   
+These calculations helped compare each city's living expenses with its average annual income.    These calculations helped compare each city's living expenses with its average annual income.
+
+## Data Visualization
+
+The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities.
+
+![Cost of Living Canada Dashboard](cost%20of%20living%20dashboard.png)   ## Data Visualization
+
+The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities.
+
+                                                                                                                              
+
+## Key Findings
+
+The analysis revealed several differences in affordability across the five Canadian cities. 
+
+The analysis revealed several differences in affordability across the five Canadian cities. 
+
+The analysis revealed several differences in affordability across the five Canadian cities.
+
+- **Montreal had the lowest total monthly basic living costs** at approximately $4,399.50 per month.
+- **Vancouver had the highest total monthly basic living costs** at approximately $5,729.25 per month.
+- **Calgary had the highest average annual income** at $131,000.
+- Calgary also had the **highest estimated income remaining after basic living costs**, at approximately $75,584 per year.
+- **Toronto showed the greatest financial pressure** in this dataset, with basic living costs representing approximately 83.1% of average annual income.
+- Calgary's basic living costs represented approximately 42.3% of average annual income, making it the strongest affordability result among the five cities analyzed.
+
+### Conclusion
+
+Based on the available data, Calgary appears to provide the strongest balance between average income and basic living expenses among the five cities analyzed.
+
+Although Montreal has the lowest total basic living costs, its average income is also lower than Calgary's. Vancouver has a relatively high average income, but it also has the highest basic living costs in the dataset.
+
+These findings show that a lower cost of living alone does not necessarily mean that a city is more affordable. Income should also be considered when comparing affordability.    
+## Technologies Used
+
+The following tools and technologies were used to complete this project:
+
+- **Microsoft Excel** – Used for data cleaning, calculations, analysis, tables, and data visualization.
+- **GitHub** – Used to store, document, and showcase the project.
+- **Markdown** – Used to create and format the project README documentation.
+
+### Excel Skills Demonstrated
+
+- Data cleaning and preparation
+- Currency and numeric formatting
+- Excel formulas and calculations
+- Data organization using tables
+- Data analysis
+- Conditional formatting
+- Charts and data visualization
+- Dashboard creation
+- ## Project Status
+
+**Completed**
+
+The dataset has been cleaned, analyzed, and visualized using Microsoft Excel. The project includes an Excel analysis workbook, affordability calculations, and a dashboard comparing five major Canadian cities.
+
+## Limitations
+
+This project currently focuses mainly on affordability based on rent, food, transportation, utilities, and average income.
+
+Although the project title refers to quality of life, the current dataset does not include direct quality-of-life indicators such as healthcare access, safety, employment rate, commute time, or life satisfaction.
+
+Future analysis could include these additional indicators to provide a broader comparison of quality of life across Canadian cities.
+
+## Credits
+
+This project was created as part of my Data Analysis studies and portfolio development.
+
+### Author
+
+**Sandy**
+
+Data Analysis Student
