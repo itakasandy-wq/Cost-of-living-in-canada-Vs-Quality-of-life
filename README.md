@@ -27,7 +27,9 @@ The main question for this project is:
 - Compare average annual income.
 - Calculate total basic monthly living costs.
 - Compare living expenses with income.
-- Identify which cities appear more affordable based on the available data.     ## Data Understanding
+- Identify which cities appear more affordable based on the available data.
+
+-   ## Data Understanding
 
 The dataset contains cost-of-living and income information for five major Canadian cities:
 
@@ -83,13 +85,13 @@ Total monthly basic costs were calculated using:
 
 *Monthly Rent + Food Costs + Transportation Costs + Utilities*
 
-These calculations helped compare each city's living expenses with its average annual income.    These calculations helped compare each city's living expenses with its average annual income.
+These calculations helped compare each city's living expenses with its average annual income.
 
 ## Data Visualization
 
 The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities.
 
-![Cost of Living Canada Dashboard](cost%20of%20living%20dashboard.png)   ## Data Visualization
+![Cost of Living Canada Dashboard](cost%20of%20living%20dashboard.png)   
 
 The following dashboard was created in Microsoft Excel to compare the cost of living and average annual income across the five Canadian cities.
 
@@ -98,10 +100,6 @@ The following dashboard was created in Microsoft Excel to compare the cost of li
 ## Key Findings
 
 The analysis revealed several differences in affordability across the five Canadian cities. 
-
-The analysis revealed several differences in affordability across the five Canadian cities. 
-
-The analysis revealed several differences in affordability across the five Canadian cities.
 
 - **Montreal had the lowest total monthly basic living costs** at approximately $4,399.50 per month.
 - **Vancouver had the highest total monthly basic living costs** at approximately $5,729.25 per month.
@@ -135,6 +133,7 @@ The following tools and technologies were used to complete this project:
 - Conditional formatting
 - Charts and data visualization
 - Dashboard creation
+ 
 - ## Project Status
 
 **Completed**
